@@ -1,0 +1,27 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="40" fill="#FFF8EE"/>
+  <g transform="translate(0 2)">
+    <path d="M383 123H817C838.029 123 855.636 138.79 859.043 159.541C861.157 172.42 851.233 184.25 838.181 184.25H361.819C348.767 184.25 338.843 172.42 340.957 159.541C344.364 138.79 361.971 123 383 123Z" fill="#D6A875" stroke="#17120F" stroke-width="11"/>
+    <path d="M429 184L489 496C492.178 512.525 506.649 524.5 523.477 524.5H676.523C693.351 524.5 707.822 512.525 711 496L771 184" fill="#B68152" stroke="#17120F" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M465 184L505 521" stroke="#17120F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M533 184L553 524" stroke="#17120F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M600 184V524" stroke="#17120F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M667 184L647 524" stroke="#17120F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M735 184L695 521" stroke="#17120F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M441 221H759" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M446 249H754" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M451 277H749" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M456 305H744" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M461 333H739" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M466 361H734" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M471 389H729" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M476 417H724" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M481 445H719" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M486 473H714" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M492 501H708" stroke="#17120F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M394 139H806" stroke="#17120F" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <text x="600" y="600" text-anchor="middle" fill="#141414" font-family="Poppins, Arial, sans-serif" font-size="118" font-weight="800">DOKO</text>
+  <text x="600" y="670" text-anchor="middle" fill="#141414" font-family="Poppins, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="11">DEALS</text>
+  <text x="600" y="718" text-anchor="middle" fill="#8A6D56" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="6">NEPAL'S SMARTER WAY TO SAVE</text>
+</svg>
